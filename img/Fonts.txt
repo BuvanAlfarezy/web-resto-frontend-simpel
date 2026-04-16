@@ -1,0 +1,9 @@
+Fonts used in this design:
+
+Font: Source Sans Pro
+Author: Paul D. Hunt
+Url: https://fonts.google.com/specimen/Source+Sans+Pro
+
+Font: Alex Brush
+Author: TypeSETit
+Url: https://fonts.google.com/specimen/Alex+Brush
